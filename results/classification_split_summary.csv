@@ -1,0 +1,5 @@
+Condition,Segments,Train_Segments,Test_Segments
+Motor_OFF,11,7,4
+Healthy_100,11,7,4
+Healthy_80,14,9,5
+Faulty_100,11,7,4

@@ -1,0 +1,9 @@
+Model,Class,Precision,Recall,F1_score,Support
+SVM_RBF,Motor_OFF,1.0,1.0,1.0,4.0
+SVM_RBF,Healthy_100,0.6666666666666666,0.5,0.5714285714285714,4.0
+SVM_RBF,Healthy_80,1.0,0.4,0.5714285714285714,5.0
+SVM_RBF,Faulty_100,0.375,0.75,0.5,4.0
+Random_Forest,Motor_OFF,1.0,1.0,1.0,4.0
+Random_Forest,Healthy_100,0.6666666666666666,1.0,0.8,4.0
+Random_Forest,Healthy_80,1.0,0.6,0.75,5.0
+Random_Forest,Faulty_100,0.5,0.5,0.5,4.0
