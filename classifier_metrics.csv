@@ -1,0 +1,3 @@
+Model,Train_Segments,Test_Segments,Accuracy_percent,Balanced_Accuracy_percent,Macro_Precision_percent,Macro_Recall_percent,Macro_F1_percent
+SVM_RBF,30,17,64.70588235294117,66.25,76.04166666666666,66.25,66.07142857142857
+Random_Forest,30,17,76.47058823529412,77.5,79.16666666666666,77.5,76.25

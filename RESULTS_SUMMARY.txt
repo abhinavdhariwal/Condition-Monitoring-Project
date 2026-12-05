@@ -1,0 +1,100 @@
+LOW-COST VIBRATION SPECTRUM ANALYSIS — GENERATED RESULTS
+==============================================================
+
+INPUT RECORDINGS
+Motor_OFF: 6098 original samples; 100.000 Hz estimated; 0 identical-axis flagged rows.
+Healthy_100: 6286 original samples; 100.000 Hz estimated; 0 identical-axis flagged rows.
+Healthy_80: 7511 original samples; 100.000 Hz estimated; 4 identical-axis flagged rows.
+Faulty_100: 6306 original samples; 100.000 Hz estimated; 0 identical-axis flagged rows.
+
+OVERALL RMS (m/s^2)
+  Condition  RMS_X_m_s2  RMS_Y_m_s2  RMS_Z_m_s2  Overall_RMS_3axis_m_s2
+  Motor_OFF      0.0208      0.0215      0.0327                  0.0256
+Healthy_100      1.1194      0.8306      0.4274                  0.8418
+ Healthy_80      0.5502      0.2914      0.1741                  0.3732
+ Faulty_100      0.7044      0.4800      0.3633                  0.5350
+
+SEGMENT DATASET: 47 non-overlapping 5.12-second segments for classification.
+
+FFT LENGTH EXPERIMENT (X axis, Welch PSD)
+  Condition Axis  FFT_Length_samples  Observation_Window_s  Frequency_Resolution_Hz  Dominant_PSD_Frequency_Hz  Peak_PSD Window
+  Motor_OFF    X                 256                  2.56                   0.3906                     3.5156    0.0000   Hann
+  Motor_OFF    X                 512                  5.12                   0.1953                     3.5156    0.0000   Hann
+  Motor_OFF    X                1024                 10.24                   0.0977                     1.6602    0.0000   Hann
+Healthy_100    X                 256                  2.56                   0.3906                     6.2500    0.0538   Hann
+Healthy_100    X                 512                  5.12                   0.1953                     6.4453    0.0700   Hann
+Healthy_100    X                1024                 10.24                   0.0977                     9.7656    0.0754   Hann
+ Healthy_80    X                 256                  2.56                   0.3906                     8.9844    0.0183   Hann
+ Healthy_80    X                 512                  5.12                   0.1953                     3.5156    0.0227   Hann
+ Healthy_80    X                1024                 10.24                   0.0977                     3.5156    0.0287   Hann
+ Faulty_100    X                 256                  2.56                   0.3906                    16.7969    0.0200   Hann
+ Faulty_100    X                 512                  5.12                   0.1953                    23.6328    0.0254   Hann
+ Faulty_100    X                1024                 10.24                   0.0977                     7.2266    0.0323   Hann
+
+WINDOWING EXPERIMENT (512-sample X-axis segments)
+  Condition      Window  FFT_Length_samples  Observation_Window_s  Dominant_Frequency_Hz  Peak_Magnitude_unscaled  Energy_Outside_Peak_pm2_Bins_percent
+  Motor_OFF        Hann                 512                  5.12                 1.1719                   0.0050                               95.6999
+  Motor_OFF Rectangular                 512                  5.12                34.9609                   0.0050                               96.1455
+Healthy_100        Hann                 512                  5.12                18.7500                   0.2952                               90.4770
+Healthy_100 Rectangular                 512                  5.12                14.0625                   0.2317                               94.1308
+ Healthy_80        Hann                 512                  5.12                 2.1484                   0.1926                               78.6187
+ Healthy_80 Rectangular                 512                  5.12                 2.7344                   0.1503                               84.6354
+ Faulty_100        Hann                 512                  5.12                13.8672                   0.2361                               86.5471
+ Faulty_100 Rectangular                 512                  5.12                16.7969                   0.2133                               92.6338
+
+SAMPLING-RATE EXPERIMENT
+  Condition  Target_Sampling_Rate_Hz  Effective_Sampling_Rate_Hz Axis  RMS_m_s2  Dominant_PSD_Frequency_Hz  Nyquist_Frequency_Hz
+  Motor_OFF                      100                       100.0    X    0.0208                     3.5156                  50.0
+  Motor_OFF                      100                       100.0    Y    0.0215                    16.7969                  50.0
+  Motor_OFF                      100                       100.0    Z    0.0327                    28.5156                  50.0
+  Motor_OFF                       50                        50.0    X    0.0149                     1.6602                  25.0
+  Motor_OFF                       50                        50.0    Y    0.0152                    13.5742                  25.0
+  Motor_OFF                       50                        50.0    Z    0.0229                    10.5469                  25.0
+  Motor_OFF                       25                        25.0    X    0.0109                     1.6602                  12.5
+  Motor_OFF                       25                        25.0    Y    0.0109                     9.5703                  12.5
+  Motor_OFF                       25                        25.0    Z    0.0163                     3.0273                  12.5
+Healthy_100                      100                       100.0    X    1.1194                     6.4453                  50.0
+Healthy_100                      100                       100.0    Y    0.8306                    27.7344                  50.0
+Healthy_100                      100                       100.0    Z    0.4274                    19.1406                  50.0
+Healthy_100                       50                        50.0    X    0.8291                     9.7656                  25.0
+Healthy_100                       50                        50.0    Y    0.5468                    19.1406                  25.0
+Healthy_100                       50                        50.0    Z    0.3065                    19.1406                  25.0
+Healthy_100                       25                        25.0    X    0.6321                     9.7656                  12.5
+Healthy_100                       25                        25.0    Y    0.3823                     1.2695                  12.5
+Healthy_100                       25                        25.0    Z    0.2065                     1.2695                  12.5
+ Healthy_80                      100                       100.0    X    0.5502                     3.5156                  50.0
+ Healthy_80                      100                       100.0    Y    0.2914                    14.0625                  50.0
+ Healthy_80                      100                       100.0    Z    0.1741                     3.5156                  50.0
+ Healthy_80                       50                        50.0    X    0.4651                     3.5156                  25.0
+ Healthy_80                       50                        50.0    Y    0.2246                    14.1602                  25.0
+ Healthy_80                       50                        50.0    Z    0.1385                     3.5156                  25.0
+ Healthy_80                       25                        25.0    X    0.3722                     3.4668                  12.5
+ Healthy_80                       25                        25.0    Y    0.1630                     9.3262                  12.5
+ Healthy_80                       25                        25.0    Z    0.1044                     3.4668                  12.5
+ Faulty_100                      100                       100.0    X    0.7044                    23.6328                  50.0
+ Faulty_100                      100                       100.0    Y    0.4800                    10.9375                  50.0
+ Faulty_100                      100                       100.0    Z    0.3633                    10.9375                  50.0
+ Faulty_100                       50                        50.0    X    0.5456                     7.2266                  25.0
+ Faulty_100                       50                        50.0    Y    0.3563                    10.9375                  25.0
+ Faulty_100                       50                        50.0    Z    0.2662                    10.9375                  25.0
+ Faulty_100                       25                        25.0    X    0.3949                     0.5859                  12.5
+ Faulty_100                       25                        25.0    Y    0.2575                    10.9863                  12.5
+ Faulty_100                       25                        25.0    Z    0.1917                    10.9863                  12.5
+
+FOUR-CLASS CLASSIFICATION: chronological split within each of the four recordings
+        Model  Train_Segments  Test_Segments  Accuracy_percent  Balanced_Accuracy_percent  Macro_Precision_percent  Macro_Recall_percent  Macro_F1_percent
+      SVM_RBF              30             17            64.706                      66.25                   76.042                 66.25            66.071
+Random_Forest              30             17            76.471                      77.50                   79.167                 77.50            76.250
+
+SPEED-TRANSFER TEST: train on 100% runs; evaluate held-out tails and the full Healthy_80 run
+        Model                                                     Test_Set  Overall_Accuracy_percent  Overall_Balanced_Accuracy_percent  Healthy_80_Correct_Healthy_percent  Healthy_80_False_Faulty_Count  Healthy_80_Segment_Count
+      SVM_RBF Held-out tails of Healthy_100/Faulty_100 plus all Healthy_80                    36.364                             51.389                               7.143                             13                        14
+Random_Forest Held-out tails of Healthy_100/Faulty_100 plus all Healthy_80                    27.273                             36.111                               0.000                             14                        14
+
+INTERPRETATION LIMITATIONS
+- There is one recording for each condition; segments from one run are not independent repeat experiments.
+- Chronological holdout is a within-recording preliminary check, not external validation on a new run or machine.
+- The Healthy_80 transfer check tests speed transfer for one specific recording only.
+- Commanded PWM percentages are not measured RPM.
+- At approximately 100 Hz, the Nyquist frequency is approximately 50 Hz. At 50 Hz sampling it is 25 Hz; at 25 Hz sampling it is 12.5 Hz.
+- The identical-axis row flag is a data-quality heuristic; its cause is not established by the CSV alone.

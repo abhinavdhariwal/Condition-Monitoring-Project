@@ -1,0 +1,3 @@
+Model,Test_Set,Overall_Accuracy_percent,Overall_Balanced_Accuracy_percent,Healthy_80_Correct_Healthy_percent,Healthy_80_False_Faulty_Count,Healthy_80_Segment_Count
+SVM_RBF,Held-out tails of Healthy_100/Faulty_100 plus all Healthy_80,36.36363636363637,51.388888888888886,7.142857142857142,13,14
+Random_Forest,Held-out tails of Healthy_100/Faulty_100 plus all Healthy_80,27.27272727272727,36.11111111111111,0.0,14,14

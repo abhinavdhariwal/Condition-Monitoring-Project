@@ -1,0 +1,5 @@
+True_Condition,Motor_OFF,Healthy_100,Healthy_80,Faulty_100
+Motor_OFF,4,0,0,0
+Healthy_100,0,4,0,0
+Healthy_80,0,0,3,2
+Faulty_100,0,2,0,2
